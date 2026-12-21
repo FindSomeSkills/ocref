@@ -19,10 +19,10 @@ OCRef is an English-language OC generator for original characters. Describe a ch
 - Sheet contents: front view, side and back views, four expressions, colour palette, detail call-outs.
 - Styles: Anime, Chibi, Ink.
 - Model: Doubao-Seedream-5.5.
-- Pricing: first sheet free; one-time credit packs, not a subscription.
+- Pricing: one free sheet per visitor per day; Starter is $9 for 80 credits, Studio is $19 for 200 credits; one credit per sheet; one-time purchase, no subscription.
 
 ## Current availability
 
-As of 2026-12-21, the free daily sheet is live and needs no signup. Credit packs are listed at $9 for 80 credits and $19 for 200 credits, but checkout is closed while Waffo reviews the store. Credit packs are not on public sale yet.
+As of 2026-12-21, checkout is open. The free daily sheet is live and needs no signup. Credit packs are available through Waffo Pancake: Starter is $9 for 80 credits and Studio is $19 for 200 credits. Both are one-time purchases with no subscription. Sign in to your OCRef account before choosing a pack.
 
 This repository is a public project page for the live site. The production app runs at [ocref.com](https://ocref.com/).
